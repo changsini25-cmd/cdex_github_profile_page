@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="문제를 제품으로 바꾸는 개발자 포트폴리오 웹사이트"
+    />
+    <title>Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="첫 화면으로 이동">
+        <span class="brand-mark">D</span>
+        <span>Dev Portfolio</span>
+      </a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#work">프로젝트</a>
+        <a href="#skills">기술</a>
+        <a href="#about">소개</a>
+        <a href="#contact">연락</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Frontend Developer / Product Builder</p>
+          <h1>사용자가 바로 이해하는 웹 경험을 만듭니다.</h1>
+          <p class="hero-text">
+            기획 의도를 화면으로 옮기고, 반응형 UI와 깔끔한 코드로 실제 서비스에
+            필요한 결과물을 빠르게 구현합니다.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">프로젝트 보기</a>
+            <a class="button ghost" href="#contact">연락하기</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="개발 작업 화면 이미지">
+          <img
+            src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80"
+            alt="노트북에 코드가 표시된 개발 작업 환경"
+          />
+          <div class="status-panel">
+            <span class="status-dot"></span>
+            <div>
+              <strong>Available for projects</strong>
+              <span>Web, dashboard, landing page</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section stats" aria-label="핵심 지표">
+        <div>
+          <strong>3+</strong>
+          <span>Years building web products</span>
+        </div>
+        <div>
+          <strong>12</strong>
+          <span>Released side projects</span>
+        </div>
+        <div>
+          <strong>98%</strong>
+          <span>Mobile-first page quality</span>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2>최근 프로젝트</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span>01</span>
+              <a href="#" aria-label="프로젝트 링크 열기">View</a>
+            </div>
+            <h3>커머스 관리자 대시보드</h3>
+            <p>
+              매출, 주문, 고객 문의를 한 화면에서 확인하는 운영용 대시보드를
+              설계하고 구현했습니다.
+            </p>
+            <ul class="tag-list">
+              <li>React</li>
+              <li>Chart</li>
+              <li>Responsive</li>
+            </ul>
+          </article>
+
+          <article class="project-card featured">
+            <div class="project-top">
+              <span>02</span>
+              <a href="#" aria-label="프로젝트 링크 열기">View</a>
+            </div>
+            <h3>콘텐츠 예약 발행 도구</h3>
+            <p>
+              크리에이터가 게시 일정을 관리하고 썸네일, 제목, 설명을 빠르게
+              정리할 수 있는 작업 도구입니다.
+            </p>
+            <ul class="tag-list">
+              <li>Next.js</li>
+              <li>Automation</li>
+              <li>UX</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span>03</span>
+              <a href="#" aria-label="프로젝트 링크 열기">View</a>
+            </div>
+            <h3>브랜드 랜딩 페이지</h3>
+            <p>
+              모바일 유입이 많은 캠페인 페이지를 빠르게 로딩되도록 만들고,
+              전환 버튼을 눈에 띄게 배치했습니다.
+            </p>
+            <ul class="tag-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Performance</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="skills">
+        <div>
+          <p class="eyebrow">Skills</p>
+          <h2>필요한 기능을 안정적으로 완성합니다.</h2>
+        </div>
+        <div class="skill-grid">
+          <div>
+            <h3>화면 구현</h3>
+            <p>HTML, CSS, JavaScript, React 기반의 반응형 화면 제작</p>
+          </div>
+          <div>
+            <h3>제품 개선</h3>
+            <p>사용 흐름 정리, 버튼 배치, 페이지 속도와 접근성 개선</p>
+          </div>
+          <div>
+            <h3>운영 도구</h3>
+            <p>관리자 페이지, 데이터 표, 검색/필터, 차트 화면 구현</p>
+          </div>
+          <div>
+            <h3>배포</h3>
+            <p>GitHub Pages, Vercel, Netlify를 활용한 정적 사이트 배포</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="about-copy">
+          <p class="eyebrow">About</p>
+          <h2>비즈니스 목표를 이해하고, 화면으로 끝까지 옮깁니다.</h2>
+          <p>
+            저는 작은 요구사항도 실제 사용자가 보는 장면으로 바꾸는 일을
+            중요하게 생각합니다. 보기 좋은 화면에서 멈추지 않고, 수정하기 쉬운
+            구조와 안정적인 사용성을 함께 챙깁니다.
+          </p>
+        </div>
+        <div class="timeline">
+          <div>
+            <span>2026</span>
+            <p>개인 포트폴리오와 사이드 프로젝트 정리</p>
+          </div>
+          <div>
+            <span>2025</span>
+            <p>관리자 화면, 캠페인 페이지, 자동화 도구 제작</p>
+          </div>
+          <div>
+            <span>2024</span>
+            <p>웹 프론트엔드 중심의 실무 프로젝트 참여</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <p class="eyebrow">Contact</p>
+        <h2>함께 만들 웹사이트나 서비스가 있다면 연락주세요.</h2>
+        <div class="contact-row">
+          <a class="button primary" href="mailto:hello@example.com">hello@example.com</a>
+          <button class="button ghost" type="button" data-copy="hello@example.com">
+            이메일 복사
+          </button>
+          <a class="button ghost" href="https://github.com/" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+        </div>
+        <p class="copy-message" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> Developer Portfolio</span>
+      <a href="#top">맨 위로</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
